@@ -262349,5 +262349,4303 @@
         }
       ]
     }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144364!8p1Y01": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:24:49.981Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144364!8p1Y01",
+      "title": "Avslagsbrev 2- stilling besatt - Helsefagarbeider Indre Havn sykehjem avd. 1, Horten kommune - st. ref. 5199608910",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/73095",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/19376-44",
+        "DEPARTMENT": "Indre havn sykehjem"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144224!a08kzd": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:24:51.883Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144224!a08kzd",
+      "title": "Forslag til endring av vinmonopolloven - høring",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72955",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20276-1",
+        "DEPARTMENT": "Dokumentsenter"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026",
+        "Avsender": "Helse- Og Omsorgsdepartementet"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 4,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304997_1_A!d-1100144224!FalQJw",
+          "title": "Høring - Forslag til endringer i vinmonopolloven - innføring av generalforsamling, opph(2933671) (pdf, 115KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304997_1_A!d-1100144224!FalQJw?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304996_1_A!d-1100144224!m3dX7k",
+          "title": "Forslag til endring av vinmonopolloven - høring (pdf, 66KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304996_1_A!d-1100144224!m3dX7k?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304998_1_A!d-1100144224!PadOXZ",
+          "title": "Høringsnotat - forslag til endringer i vinmonopolloven(2933407) (pdf, 371KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304998_1_A!d-1100144224!PadOXZ?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304999_1_A!d-1100144224!MlisMc",
+          "title": "Høringsliste(2932628) (pdf, 42KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304999_1_A!d-1100144224!MlisMc?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 4,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304997_1_A!d-1100144224!FalQJw?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304997_1_A!d-1100144224!FalQJw",
+          "title": "Høring - Forslag til endringer i vinmonopolloven - innføring av generalforsamling, opph(2933671) (pdf, 115KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304997_1_A!d-1100144224!FalQJw?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304996_1_A!d-1100144224!m3dX7k",
+          "title": "Forslag til endring av vinmonopolloven - høring (pdf, 66KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304996_1_A!d-1100144224!m3dX7k?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304998_1_A!d-1100144224!PadOXZ",
+          "title": "Høringsnotat - forslag til endringer i vinmonopolloven(2933407) (pdf, 371KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304998_1_A!d-1100144224!PadOXZ?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304999_1_A!d-1100144224!MlisMc",
+          "title": "Høringsliste(2932628) (pdf, 42KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304999_1_A!d-1100144224!MlisMc?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147655!vgTSQ1": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:24:52.420Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147655!vgTSQ1",
+      "title": "Innkalling til intervju - Assistenter Indre Havn sykehjem, Åsgårdstrand sykehjem, Åsgata omsorgsbolig - st. ref. 5215707701",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76386",
+        "DATE": "11.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20408-172",
+        "DEPARTMENT": "Indre havn sykehjem"
+      },
+      "textFields": {
+        "Brev-/journaldato": "11.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144327!NnNxNm": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:24:54.698Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144327!NnNxNm",
+      "title": "Klage på kommunens tjenester - avslag støttekontakt - avgjørelse i klagesak - kopi",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/73058",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/18056-4",
+        "DEPARTMENT": "Mestring og helse"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147811!hpoVfF": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:24:56.919Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147811!hpoVfF",
+      "title": "Svar på søknad - Leder   Nav avdeling for kommunale tjenester, Horten kommune - st. ref. 5219878533",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76542",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20623-9",
+        "DEPARTMENT": "Nav Horten"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100146146!wqUqSR": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:24:59.933Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100146146!wqUqSR",
+      "title": "233/4 - Skaug - overvannsledning - søknad om ferdigattest",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/74877",
+        "DATE": "04.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20851-1",
+        "DEPARTMENT": "Plan og utbyggingstjenester"
+      },
+      "textFields": {
+        "Brev-/journaldato": "04.12.2026",
+        "Avsender": "Multiconsult Norge As"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 3,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310070_1_A!d-1100146146!CGYhM7",
+          "title": "0 Søknad om ferdigattest Signert (pdf, 69KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310070_1_A!d-1100146146!CGYhM7?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310069_1_A!d-1100146146!7kgRwL",
+          "title": "233/4 - Skaug - overvannsledning - søknad om ferdigattest (pdf, 82KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310069_1_A!d-1100146146!7kgRwL?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310071_1_A!d-1100146146!gXc2AX",
+          "title": "G1 Gjennomføringsplan Ver2 Signert (pdf, 74KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310071_1_A!d-1100146146!gXc2AX?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 3,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310070_1_A!d-1100146146!CGYhM7?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310070_1_A!d-1100146146!CGYhM7",
+          "title": "0 Søknad om ferdigattest Signert (pdf, 69KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310070_1_A!d-1100146146!CGYhM7?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310069_1_A!d-1100146146!7kgRwL",
+          "title": "233/4 - Skaug - overvannsledning - søknad om ferdigattest (pdf, 82KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310069_1_A!d-1100146146!7kgRwL?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310071_1_A!d-1100146146!gXc2AX",
+          "title": "G1 Gjennomføringsplan Ver2 Signert (pdf, 74KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310071_1_A!d-1100146146!gXc2AX?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100146148!E8naAO": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:02.655Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100146148!E8naAO",
+      "title": "233/4 - Skaug - overvannsledning - søknad om ferdigattest - med oppdatert gjennomføringsplan",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/74879",
+        "DATE": "04.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20851-2",
+        "DEPARTMENT": "Plan og utbyggingstjenester"
+      },
+      "textFields": {
+        "Brev-/journaldato": "04.12.2026",
+        "Avsender": "Multiconsult Norge As"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 3,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310092_1_A!d-1100146148!wTsI0s",
+          "title": "233/4 - Skaug - overvannsledning - søknad om ferdigattest - med oppdatert gjennomføringsplan (pdf, 120KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310092_1_A!d-1100146148!wTsI0s?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310093_1_A!d-1100146148!mgUNSc",
+          "title": "0 Søknad om ferdigattest Signert (pdf, 69KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310093_1_A!d-1100146148!mgUNSc?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310094_1_A!d-1100146148!ctcsGE",
+          "title": "G1 Gjennomføringsplan Ver2 Signert (pdf, 74KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310094_1_A!d-1100146148!ctcsGE?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 3,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310092_1_A!d-1100146148!wTsI0s?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310092_1_A!d-1100146148!wTsI0s",
+          "title": "233/4 - Skaug - overvannsledning - søknad om ferdigattest - med oppdatert gjennomføringsplan (pdf, 120KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310092_1_A!d-1100146148!wTsI0s?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310093_1_A!d-1100146148!mgUNSc",
+          "title": "0 Søknad om ferdigattest Signert (pdf, 69KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310093_1_A!d-1100146148!mgUNSc?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310094_1_A!d-1100146148!ctcsGE",
+          "title": "G1 Gjennomføringsplan Ver2 Signert (pdf, 74KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-310094_1_A!d-1100146148!ctcsGE?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147803!voQOqF": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:04.231Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147803!voQOqF",
+      "title": "Fast arbeidsavtale - assistent (helse) - frist utløpt",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76534",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/19693-149",
+        "DEPARTMENT": "Fogdehaven bofellesskap"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147630!g7bbxR": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:05.956Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147630!g7bbxR",
+      "title": "127/180 - Arne Beckers gate 47 - bruksendring av kjeller fra tilllegsdel til hoveddel, innvendig ombygging, fasadeendring - søknad om midlertidig brukstillatelse",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76361",
+        "DATE": "11.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20760-1",
+        "DEPARTMENT": "Plan og utbyggingstjenester"
+      },
+      "textFields": {
+        "Journaldato": "11.12.2026",
+        "Brevdato": "10.12.2026",
+        "Avsender": "KB Arkitekter AS"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 4,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314261_1_A!d-1100147630!B8eKxl",
+          "title": "127/180 - Arne Beckers gate 47 - bruksendring av kjeller fra tilllegsdel til hoveddel, innvendig ombygging, fasadeendring - søknad om midlertidig brukstillatelse (pdf, 47KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314261_1_A!d-1100147630!B8eKxl?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314262_1_A!d-1100147630!CAkk6g",
+          "title": "2_ANKO_ErklaeringSelvbygger_Signert samsvar UTF-Sanitærinstallasjoner_UTF-Innvendig sanitæ (pdf, 317KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314262_1_A!d-1100147630!CAkk6g?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314266_1_A!d-1100147630!tQHMfC",
+          "title": "6_Gjennomføringsplan_Gjennomfoeringsplan (pdf, 52KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314266_1_A!d-1100147630!tQHMfC?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": null,
+          "title": "5 systemfiler som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 3,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314261_1_A!d-1100147630!B8eKxl?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314261_1_A!d-1100147630!B8eKxl",
+          "title": "127/180 - Arne Beckers gate 47 - bruksendring av kjeller fra tilllegsdel til hoveddel, innvendig ombygging, fasadeendring - søknad om midlertidig brukstillatelse (pdf, 47KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314261_1_A!d-1100147630!B8eKxl?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314262_1_A!d-1100147630!CAkk6g",
+          "title": "2_ANKO_ErklaeringSelvbygger_Signert samsvar UTF-Sanitærinstallasjoner_UTF-Innvendig sanitæ (pdf, 317KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314262_1_A!d-1100147630!CAkk6g?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314266_1_A!d-1100147630!tQHMfC",
+          "title": "6_Gjennomføringsplan_Gjennomfoeringsplan (pdf, 52KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314266_1_A!d-1100147630!tQHMfC?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144267!O8T8LV": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:07.248Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144267!O8T8LV",
+      "title": "128/46 - Steingata 2B - bruksendring og fasadeendring - befaringsrapport - Innsynsbegjæring - 26/60539",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72998",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20280-1",
+        "DEPARTMENT": "Dokumentsenter"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026",
+        "Avsender": "Hina Aslam"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305068_1_A!d-1100144267!0hkgsy",
+          "title": "128/46 - Steingata 2B - bruksendring og fasadeendring - befaringsrapport - Innsynsbegjæring (pdf, 61KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305068_1_A!d-1100144267!0hkgsy?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 1,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305068_1_A!d-1100144267!0hkgsy?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305068_1_A!d-1100144267!0hkgsy",
+          "title": "128/46 - Steingata 2B - bruksendring og fasadeendring - befaringsrapport - Innsynsbegjæring (pdf, 61KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305068_1_A!d-1100144267!0hkgsy?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144225!VUAUp5": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:09.758Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144225!VUAUp5",
+      "title": "Oversendelse av avtale til signering - signert - innsynsbegjæring - 26/72074",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72956",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20277-1",
+        "DEPARTMENT": "Dokumentsenter"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026",
+        "Avsender": "Rolf-Martin Hansen"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305000_1_A!d-1100144225!PiB10D",
+          "title": "Oversendelse av avtale til signering - signert - innsynsbegjæring (pdf, 60KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305000_1_A!d-1100144225!PiB10D?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 1,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305000_1_A!d-1100144225!PiB10D?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305000_1_A!d-1100144225!PiB10D",
+          "title": "Oversendelse av avtale til signering - signert - innsynsbegjæring (pdf, 60KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305000_1_A!d-1100144225!PiB10D?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144242!kIEkKt": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:11.011Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144242!kIEkKt",
+      "title": "Oversendelse av avtale til signering - signert - svar på innsynsbegjæring - 26/72074",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72973",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20277-2",
+        "DEPARTMENT": "Dokumentsenter"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026",
+        "Mottaker": "Rolf-Martin Hansen"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305029_1_A!d-1100144242!HMsU6O",
+          "title": "Oversendelse av avtale til signering - signert - svar på innsynsbegjæring (pdf, 104KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305029_1_A!d-1100144242!HMsU6O?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305036_1_A!d-1100144242!f1dKe3",
+          "title": "Oversendelse av avtale til signering - signert (pdf, 506KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305036_1_A!d-1100144242!f1dKe3?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 2,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305029_1_A!d-1100144242!HMsU6O?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305029_1_A!d-1100144242!HMsU6O",
+          "title": "Oversendelse av avtale til signering - signert - svar på innsynsbegjæring (pdf, 104KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305029_1_A!d-1100144242!HMsU6O?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305036_1_A!d-1100144242!f1dKe3",
+          "title": "Oversendelse av avtale til signering - signert (pdf, 506KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305036_1_A!d-1100144242!f1dKe3?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144185!YEe0D1": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:12.166Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144185!YEe0D1",
+      "title": "Utgifter til Vestfold interkommunale brannvesen - 2024 - 2027 - innsynsbegjæring",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72916",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20271-1",
+        "DEPARTMENT": "Utbygging, miljø og teknikk"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026",
+        "Avsender": "Per Annar Holm"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304915_1_A!d-1100144185!hsYW9I",
+          "title": "Utgifter til Vestfold interkommunale brannvesen - 2024 - 2027 - innsynsbegjæring (pdf, 72KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304915_1_A!d-1100144185!hsYW9I?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 1,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304915_1_A!d-1100144185!hsYW9I?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304915_1_A!d-1100144185!hsYW9I",
+          "title": "Utgifter til Vestfold interkommunale brannvesen - 2024 - 2027 - innsynsbegjæring (pdf, 72KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304915_1_A!d-1100144185!hsYW9I?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144391!y18azU": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:14.029Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144391!y18azU",
+      "title": "Søknad og CV - Helsefagarbeider - st. ref. (5204191885)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/73122",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20170-18",
+        "DEPARTMENT": "Sykepleieenheten"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144218!LQ3vKE": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:14.674Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144218!LQ3vKE",
+      "title": "Søknad og CV - Helsefagarbeider - st. ref. (5204191885)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72949",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20170-14",
+        "DEPARTMENT": "Sykepleieenheten"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144211!EBG0Op": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:15.983Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144211!EBG0Op",
+      "title": "Søknad og CV - Helsefagarbeider - st. ref. (5204191885)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72942",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20170-13",
+        "DEPARTMENT": "Sykepleieenheten"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144213!wOxWPP": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:18.458Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144213!wOxWPP",
+      "title": "105/1 - landbrukseiendom - spørsmål om konsesjon/boplikt",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72944",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20274-1",
+        "DEPARTMENT": "Plan og utbyggingstjenester"
+      },
+      "textFields": {
+        "Journaldato": "25.11.2026",
+        "Brevdato": "24.11.2026",
+        "Avsender": "Anders Skoe"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304972_1_A!d-1100144213!SO9xnl",
+          "title": "105/1 - landbrukseiendom - spørsmål om konsesjon/boplikt (pdf, 68KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304972_1_A!d-1100144213!SO9xnl?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 1,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304972_1_A!d-1100144213!SO9xnl?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304972_1_A!d-1100144213!SO9xnl",
+          "title": "105/1 - landbrukseiendom - spørsmål om konsesjon/boplikt (pdf, 68KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304972_1_A!d-1100144213!SO9xnl?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144290!aVdy51": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:20.976Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144290!aVdy51",
+      "title": "47/209 - egenerklæring om konsesjonsfrihet ved erverv av fast eiendom",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/73021",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20286-1",
+        "DEPARTMENT": "Plan og utbyggingstjenester"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026",
+        "Avsender": "Origo Næringspark As"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305110_1_A!d-1100144290!RWDdxH",
+          "title": "47/209 - egenerklæring om konsesjonsfrihet ved erverv av fast eiendom (pdf, 2,5MB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305110_1_A!d-1100144290!RWDdxH?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 1,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305110_1_A!d-1100144290!RWDdxH?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305110_1_A!d-1100144290!RWDdxH",
+          "title": "47/209 - egenerklæring om konsesjonsfrihet ved erverv av fast eiendom (pdf, 2,5MB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305110_1_A!d-1100144290!RWDdxH?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100087089!jAIcnF": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:22.149Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100087089!jAIcnF",
+      "title": "100/139 - deling av grunneiendom - søknad om fradeling",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/15820",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2025/21000-3",
+        "DEPARTMENT": "Plan og utbyggingstjenester"
+      },
+      "textFields": {
+        "Journaldato": "25.11.2026",
+        "Brevdato": "09.02.2026",
+        "Mottaker": "Horten kommune"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": null,
+          "title": "2 filer som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144188!Dlu2At": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:23.513Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144188!Dlu2At",
+      "title": "Parkeringstillatelse for forflytningshemmede - søknad - vedtak",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72919",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/19596-4",
+        "DEPARTMENT": "Samferdsel og parkering"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": null,
+          "title": "2 filer som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144251!Qx2M0I": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:24.630Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144251!Qx2M0I",
+      "title": "Parkeringstillatelse for forflytningshemmede - søknad - vedtak",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72982",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20185-2",
+        "DEPARTMENT": "Samferdsel og parkering"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": null,
+          "title": "2 filer som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100123127!bEFVQE": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:26.004Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100123127!bEFVQE",
+      "title": "Kulturplan Horten Kommune 2027-2031",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/51858",
+        "DATE": "15.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/16312-1",
+        "DEPARTMENT": "Kulturadministrasjon"
+      },
+      "textFields": {
+        "Journaldato": "15.12.2026",
+        "Brevdato": "27.08.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 19,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-256545_11_A!d-1100123127!Sy7X0A",
+          "title": "Kulturplan Horten Kommune 2027-2031 (pdf, 120KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-256545_11_A!d-1100123127!Sy7X0A?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265142_1_A!d-1100123127!YqkqF7",
+          "title": "Kulturplan 2027 - 2031 Forslag til politisk behandling (pdf, 890KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265142_1_A!d-1100123127!YqkqF7?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265125_1_A!d-1100123127!ny0ahc",
+          "title": "Innspill plansmie 26 samlet (pdf, 68KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265125_1_A!d-1100123127!ny0ahc?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265126_1_A!d-1100123127!jitLgQ",
+          "title": "Analyse_Innspill_Kultursjef_Horten (pdf, 140KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265126_1_A!d-1100123127!jitLgQ?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265127_1_A!d-1100123127!NQfXmI",
+          "title": "Kunnskapsgrunnlag kulturplan barn og unge (kultureksperter) (pdf, 1,4MB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265127_1_A!d-1100123127!NQfXmI?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265128_1_A!d-1100123127!95iGzV",
+          "title": "Høringsinnspill kulturplan 2027-2031 (pdf, 145KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265128_1_A!d-1100123127!95iGzV?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265129_1_A!d-1100123127!BdVURx",
+          "title": "Høringsinnspill kulturplan 2027-2031 (pdf, 115KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265129_1_A!d-1100123127!BdVURx?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265130_1_A!d-1100123127!938MPg",
+          "title": "Innspill og tanker om \"Borre Vikingland\" (pdf, 180KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265130_1_A!d-1100123127!938MPg?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265131_1_A!d-1100123127!uWykQE",
+          "title": "Vikingland_oppdatert_ideskisse_11-08-2026 (pdf, 647KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265131_1_A!d-1100123127!uWykQE?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265132_1_A!d-1100123127!dRpIpu",
+          "title": "Høringsinnspill kulturplan 2027-2031 - Forsvarsbygg (pdf, 127KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265132_1_A!d-1100123127!dRpIpu?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265133_1_A!d-1100123127!qxHIs0",
+          "title": "Høringssvar Vestfoldmuseene (pdf, 103KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265133_1_A!d-1100123127!qxHIs0?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265134_1_A!d-1100123127!Rvotaw",
+          "title": "Horten kommune kulturplan 2027-2031 - høringssvar (pdf, 88KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265134_1_A!d-1100123127!Rvotaw?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265135_1_A!d-1100123127!0NSMHi",
+          "title": "Høringsinnspill kulturplan 2027-2031 - KNMM (pdf, 126KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265135_1_A!d-1100123127!0NSMHi?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265136_1_A!d-1100123127!510Fc3",
+          "title": "Kulturplan Horten kommune 2027 - 2031 - høringsinnspill (pdf, 108KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265136_1_A!d-1100123127!510Fc3?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265137_1_A!d-1100123127!slNARd",
+          "title": "Kulturplanen  2027 - 2031 høringssvar fra Svein Johan Lindstad (pdf, 297KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265137_1_A!d-1100123127!slNARd?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265138_1_A!d-1100123127!Xh7BVv",
+          "title": "Kulturplan Horten kommune 2027 - 2031 - høringsinnspill (pdf, 55KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265138_1_A!d-1100123127!Xh7BVv?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265139_1_A!d-1100123127!ya7vbR",
+          "title": "Høringsinnspill til Kulturplan, Horten kommune (pdf, 80KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265139_1_A!d-1100123127!ya7vbR?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265140_1_A!d-1100123127!t46QEq",
+          "title": "Kulturplan Horten kommune 2027 - 2031 - høringsinnspill (pdf, 64KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265140_1_A!d-1100123127!t46QEq?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265141_1_A!d-1100123127!zUPIlo",
+          "title": "Høringsinnspill kulturplan 2027–2031 (pdf, 67KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265141_1_A!d-1100123127!zUPIlo?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 19,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-256545_11_A!d-1100123127!Sy7X0A?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-256545_11_A!d-1100123127!Sy7X0A",
+          "title": "Kulturplan Horten Kommune 2027-2031 (pdf, 120KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-256545_11_A!d-1100123127!Sy7X0A?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265142_1_A!d-1100123127!YqkqF7",
+          "title": "Kulturplan 2027 - 2031 Forslag til politisk behandling (pdf, 890KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265142_1_A!d-1100123127!YqkqF7?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265125_1_A!d-1100123127!ny0ahc",
+          "title": "Innspill plansmie 26 samlet (pdf, 68KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265125_1_A!d-1100123127!ny0ahc?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265126_1_A!d-1100123127!jitLgQ",
+          "title": "Analyse_Innspill_Kultursjef_Horten (pdf, 140KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265126_1_A!d-1100123127!jitLgQ?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265127_1_A!d-1100123127!NQfXmI",
+          "title": "Kunnskapsgrunnlag kulturplan barn og unge (kultureksperter) (pdf, 1,4MB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265127_1_A!d-1100123127!NQfXmI?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265128_1_A!d-1100123127!95iGzV",
+          "title": "Høringsinnspill kulturplan 2027-2031 (pdf, 145KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265128_1_A!d-1100123127!95iGzV?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265129_1_A!d-1100123127!BdVURx",
+          "title": "Høringsinnspill kulturplan 2027-2031 (pdf, 115KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265129_1_A!d-1100123127!BdVURx?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265130_1_A!d-1100123127!938MPg",
+          "title": "Innspill og tanker om \"Borre Vikingland\" (pdf, 180KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265130_1_A!d-1100123127!938MPg?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265131_1_A!d-1100123127!uWykQE",
+          "title": "Vikingland_oppdatert_ideskisse_11-08-2026 (pdf, 647KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265131_1_A!d-1100123127!uWykQE?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265132_1_A!d-1100123127!dRpIpu",
+          "title": "Høringsinnspill kulturplan 2027-2031 - Forsvarsbygg (pdf, 127KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265132_1_A!d-1100123127!dRpIpu?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265133_1_A!d-1100123127!qxHIs0",
+          "title": "Høringssvar Vestfoldmuseene (pdf, 103KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265133_1_A!d-1100123127!qxHIs0?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265134_1_A!d-1100123127!Rvotaw",
+          "title": "Horten kommune kulturplan 2027-2031 - høringssvar (pdf, 88KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265134_1_A!d-1100123127!Rvotaw?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265135_1_A!d-1100123127!0NSMHi",
+          "title": "Høringsinnspill kulturplan 2027-2031 - KNMM (pdf, 126KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265135_1_A!d-1100123127!0NSMHi?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265136_1_A!d-1100123127!510Fc3",
+          "title": "Kulturplan Horten kommune 2027 - 2031 - høringsinnspill (pdf, 108KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265136_1_A!d-1100123127!510Fc3?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265137_1_A!d-1100123127!slNARd",
+          "title": "Kulturplanen  2027 - 2031 høringssvar fra Svein Johan Lindstad (pdf, 297KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265137_1_A!d-1100123127!slNARd?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265138_1_A!d-1100123127!Xh7BVv",
+          "title": "Kulturplan Horten kommune 2027 - 2031 - høringsinnspill (pdf, 55KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265138_1_A!d-1100123127!Xh7BVv?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265139_1_A!d-1100123127!ya7vbR",
+          "title": "Høringsinnspill til Kulturplan, Horten kommune (pdf, 80KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265139_1_A!d-1100123127!ya7vbR?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265140_1_A!d-1100123127!t46QEq",
+          "title": "Kulturplan Horten kommune 2027 - 2031 - høringsinnspill (pdf, 64KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265140_1_A!d-1100123127!t46QEq?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265141_1_A!d-1100123127!zUPIlo",
+          "title": "Høringsinnspill kulturplan 2027–2031 (pdf, 67KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-265141_1_A!d-1100123127!zUPIlo?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147799!wSSZvT": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:27.230Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147799!wSSZvT",
+      "title": "Svar på søknad - Arbeidsleder Kongeveien dagsenter, Horten kommune - st. ref. 5129678133",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76530",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20725-11",
+        "DEPARTMENT": "Aktivitetstilbud"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147807!zWhhgr": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:29.320Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147807!zWhhgr",
+      "title": "Svar på søknad - Renholdsmedarbeider Renhold, Horten kommune - st. ref. 5213042803",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76538",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20776-13",
+        "DEPARTMENT": "Renhold"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147795!b6QnRZ": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:29.816Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147795!b6QnRZ",
+      "title": "Svar på søknad - Vegforvalter Samferdsel, Horten kommune - st. ref. 5213466132",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76526",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20379-47",
+        "DEPARTMENT": "Samferdsel og parkering"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147812!jcySnc": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:31.123Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147812!jcySnc",
+      "title": "Søknad og CV - Tilkallingsvikar lærer - st. ref. (5215626285)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76543",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20619-10",
+        "DEPARTMENT": "Lillås barneskole"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147814!NIG1j4": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:32.328Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147814!NIG1j4",
+      "title": "Søknad og CV - Lærer - st. ref. (5222254183)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76545",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20724-13",
+        "DEPARTMENT": "Borre ungdomsskole"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147794!JaQeSd": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:33.561Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147794!JaQeSd",
+      "title": "Søknad og CV - Vegforvalter - st. ref. (5213466132)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76525",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20379-46",
+        "DEPARTMENT": "Samferdsel og parkering"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147789!FT8iY4": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:34.818Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147789!FT8iY4",
+      "title": "Svar på søknad - Lærer Borre Ungdomsskole, Horten kommune - st. ref. 5222254183",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76520",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20724-12",
+        "DEPARTMENT": "Borre ungdomsskole"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147791!sSO8dq": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:35.927Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147791!sSO8dq",
+      "title": "Søknad og CV - Renholdsmedarbeider - st. ref. (5213042803)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76522",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20776-10",
+        "DEPARTMENT": "Renhold"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147810!hyaZ5P": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:37.299Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147810!hyaZ5P",
+      "title": "Søknad og CV - Leder   - st. ref. (5219878533)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76541",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20623-8",
+        "DEPARTMENT": "Nav Horten"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147806!27BdTW": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:38.561Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147806!27BdTW",
+      "title": "Søknad og CV - Renholdsmedarbeider - st. ref. (5213042803)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76537",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20776-12",
+        "DEPARTMENT": "Renhold"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147797!DiWQp8": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:39.824Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147797!DiWQp8",
+      "title": "Svar på søknad - Tilkallingsvikar barne- og ungdomsarbeider/assistent Lillås Skole, Horten kommune - st. ref. 5215630927",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76528",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20620-11",
+        "DEPARTMENT": "Lillås barneskole"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147801!o9QuEP": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:41.088Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147801!o9QuEP",
+      "title": "Svar på søknad - Lærer Borre Ungdomsskole, Horten kommune - st. ref. 5222248558",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76532",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20778-3",
+        "DEPARTMENT": "Borre ungdomsskole"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147802!tYL1TF": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:42.244Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147802!tYL1TF",
+      "title": "Rammeavtale for tilkallingsvikar - 01012027 - 30062027 - frist utløpt",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76533",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20493-12",
+        "DEPARTMENT": "Døgnbemannede boformer og sykehjem"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147809!AAHIFl": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:43.538Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147809!AAHIFl",
+      "title": "Svar på søknad - Vegforvalter Samferdsel, Horten kommune - st. ref. 5213466132",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76540",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20379-49",
+        "DEPARTMENT": "Samferdsel og parkering"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147792!eUt26h": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:44.714Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147792!eUt26h",
+      "title": "Svar på søknad - Renholdsmedarbeider Renhold, Horten kommune - st. ref. 5213042803",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76523",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20776-11",
+        "DEPARTMENT": "Renhold"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147813!2HvnG0": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:46.068Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147813!2HvnG0",
+      "title": "Svar på søknad - Tilkallingsvikar lærer Lillås Skole, Horten kommune - st. ref. 5215626285",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76544",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20619-11",
+        "DEPARTMENT": "Lillås barneskole"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147798!VTOFDF": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:47.346Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147798!VTOFDF",
+      "title": "Søknad og CV - Arbeidsleder - st. ref. (5129678133)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76529",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20725-10",
+        "DEPARTMENT": "Aktivitetstilbud"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147786!YUi4Nq": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:49.848Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147786!YUi4Nq",
+      "title": "Reirveien 27, 3185 Skoppum, 47/81 - avkjørsel og byggegrense etter vegloven - søknad",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76517",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20785-1",
+        "DEPARTMENT": "Samferdsel og parkering"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026",
+        "Avsender": "PETTER MAURTVETEN LUND"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 6,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314689_1_A!d-1100147786!13YTMF",
+          "title": "Reirveien 27, 3185 Skoppum, 47/81 - avkjørsel og byggegrense etter vegloven - søknad (pdf, 101KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314689_1_A!d-1100147786!13YTMF?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314690_1_A!d-1100147786!AHwbdu",
+          "title": "2026-031-s02-avkjorselsplan-1-250 (pdf, 343KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314690_1_A!d-1100147786!AHwbdu?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314691_1_A!d-1100147786!9dUc2z",
+          "title": "2026-031-s03-lengdeprofil-avkjorsel-1-100 (pdf, 86KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314691_1_A!d-1100147786!9dUc2z?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314692_1_A!d-1100147786!OOusoy",
+          "title": "2026-031-s04-snuing-1-250 (pdf, 109KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314692_1_A!d-1100147786!OOusoy?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314693_1_A!d-1100147786!3amaqN",
+          "title": "2026-031-s05-oversiktskart-1-5000 (pdf, 2,4MB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314693_1_A!d-1100147786!3amaqN?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 5,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314689_1_A!d-1100147786!13YTMF?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314689_1_A!d-1100147786!13YTMF",
+          "title": "Reirveien 27, 3185 Skoppum, 47/81 - avkjørsel og byggegrense etter vegloven - søknad (pdf, 101KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314689_1_A!d-1100147786!13YTMF?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314690_1_A!d-1100147786!AHwbdu",
+          "title": "2026-031-s02-avkjorselsplan-1-250 (pdf, 343KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314690_1_A!d-1100147786!AHwbdu?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314691_1_A!d-1100147786!9dUc2z",
+          "title": "2026-031-s03-lengdeprofil-avkjorsel-1-100 (pdf, 86KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314691_1_A!d-1100147786!9dUc2z?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314692_1_A!d-1100147786!OOusoy",
+          "title": "2026-031-s04-snuing-1-250 (pdf, 109KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314692_1_A!d-1100147786!OOusoy?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314693_1_A!d-1100147786!3amaqN",
+          "title": "2026-031-s05-oversiktskart-1-5000 (pdf, 2,4MB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314693_1_A!d-1100147786!3amaqN?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147788!6vBhxp": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:51.012Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147788!6vBhxp",
+      "title": "Søknad og CV - Lærer - st. ref. (5222254183)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76519",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20724-11",
+        "DEPARTMENT": "Borre ungdomsskole"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147815!LTML0m": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:52.281Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147815!LTML0m",
+      "title": "Svar på søknad - Lærer Borre Ungdomsskole, Horten kommune - st. ref. 5222254183",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76546",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20724-14",
+        "DEPARTMENT": "Borre ungdomsskole"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147808!BaadEx": {
+    "fetchedAt": "2026-12-16T15:24:48.333680+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:53.554Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147808!BaadEx",
+      "title": "Søknad og CV - Vegforvalter - st. ref. (5213466132)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76539",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20379-48",
+        "DEPARTMENT": "Samferdsel og parkering"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147800!Kp2ggE": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:54.439Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147800!Kp2ggE",
+      "title": "Søknad og CV - Lærer - st. ref. (5222248558)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76531",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20778-2",
+        "DEPARTMENT": "Borre ungdomsskole"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147796!jfknAO": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:55.643Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147796!jfknAO",
+      "title": "Søknad og CV - Tilkallingsvikar barne- og ungdomsarbeider/assistent - st. ref. (5215630927)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76527",
+        "DATE": "13.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20620-10",
+        "DEPARTMENT": "Lillås barneskole"
+      },
+      "textFields": {
+        "Brev-/journaldato": "13.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147784!OrJPDf": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:56.950Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147784!OrJPDf",
+      "title": "Søknad og CV - Renholdsmedarbeider - st. ref. (5213042803)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76515",
+        "DATE": "12.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20776-8",
+        "DEPARTMENT": "Renhold"
+      },
+      "textFields": {
+        "Brev-/journaldato": "12.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147779!0NNtFG": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:25:58.195Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147779!0NNtFG",
+      "title": "Søknad om frafall",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76510",
+        "DATE": "12.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20784-1",
+        "DEPARTMENT": "Samferdsel og parkering"
+      },
+      "textFields": {
+        "Brev-/journaldato": "12.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "2 filer som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147785!MUySZc": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:01.912Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147785!MUySZc",
+      "title": "Svar på søknad - Renholdsmedarbeider Renhold, Horten kommune - st. ref. 5213042803",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76516",
+        "DATE": "12.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20776-9",
+        "DEPARTMENT": "Renhold"
+      },
+      "textFields": {
+        "Brev-/journaldato": "12.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147781!wHeScX": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:03.161Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147781!wHeScX",
+      "title": "Svar på søknad - Renholdsmedarbeider Renhold, Horten kommune - st. ref. 5213042803",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76512",
+        "DATE": "12.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20776-7",
+        "DEPARTMENT": "Renhold"
+      },
+      "textFields": {
+        "Brev-/journaldato": "12.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147780!A8iatQ": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:04.410Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147780!A8iatQ",
+      "title": "Søknad og CV - Renholdsmedarbeider - st. ref. (5213042803)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76511",
+        "DATE": "12.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20776-6",
+        "DEPARTMENT": "Renhold"
+      },
+      "textFields": {
+        "Brev-/journaldato": "12.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147783!zcbsmT": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:05.679Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147783!zcbsmT",
+      "title": "Svar på søknad - Tilkallingsvikar lærer Lillås Skole, Horten kommune - st. ref. 5215626285",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76514",
+        "DATE": "12.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20619-9",
+        "DEPARTMENT": "Lillås barneskole"
+      },
+      "textFields": {
+        "Brev-/journaldato": "12.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147782!v4pT51": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:06.821Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147782!v4pT51",
+      "title": "Søknad og CV - Tilkallingsvikar lærer - st. ref. (5215626285)",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76513",
+        "DATE": "12.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20619-8",
+        "DEPARTMENT": "Lillås barneskole"
+      },
+      "textFields": {
+        "Brev-/journaldato": "12.12.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147735!JVXF1r": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:08.174Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147735!JVXF1r",
+      "title": "125/279 - Torget 6A - endring av bygg - utvendig - fasade - fasadetegninger",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76466",
+        "DATE": "11.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/13767-9",
+        "DEPARTMENT": "Plan og utbyggingstjenester"
+      },
+      "textFields": {
+        "Brev-/journaldato": "11.12.2026",
+        "Avsender": "Fjord Arkitekter As"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314561_1_A!d-1100147735!TDPpfq",
+          "title": "125/279 - Torget 6A - endring av bygg - utvendig - fasade - fasadetegninger (pdf, 5,7MB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314561_1_A!d-1100147735!TDPpfq?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314560_1_A!d-1100147735!RAELZz",
+          "title": "26/17982-1 - Torget 6A - Gbnr. 125/279 - Endring av bygg - Utvendig - Fasade - Oversender til uttalelse - Horten kommune (pdf, 96KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314560_1_A!d-1100147735!RAELZz?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 2,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314561_1_A!d-1100147735!TDPpfq?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314561_1_A!d-1100147735!TDPpfq",
+          "title": "125/279 - Torget 6A - endring av bygg - utvendig - fasade - fasadetegninger (pdf, 5,7MB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314561_1_A!d-1100147735!TDPpfq?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314560_1_A!d-1100147735!RAELZz",
+          "title": "26/17982-1 - Torget 6A - Gbnr. 125/279 - Endring av bygg - Utvendig - Fasade - Oversender til uttalelse - Horten kommune (pdf, 96KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314560_1_A!d-1100147735!RAELZz?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147697!4nidqp": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:10.329Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100147697!4nidqp",
+      "title": "132/132 - Kongeveien 48 - orientering om endring av matrikkel",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/76428",
+        "DATE": "11.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20771-1",
+        "DEPARTMENT": "Plan og utbyggingstjenester"
+      },
+      "textFields": {
+        "Brev-/journaldato": "11.12.2026",
+        "Mottaker": "Thor Anders Fevang"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314474_1_A!d-1100147697!TT1WWk",
+          "title": "132/132 - Kongeveien 48 - orientering om endring av matrikkel (pdf, 92KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314474_1_A!d-1100147697!TT1WWk?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314475_1_A!d-1100147697!qvnySN",
+          "title": "Kongeveien 48 - Enebolig - 1983 (pdf, 11,6MB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314475_1_A!d-1100147697!qvnySN?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 2,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314474_1_A!d-1100147697!TT1WWk?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314474_1_A!d-1100147697!TT1WWk",
+          "title": "132/132 - Kongeveien 48 - orientering om endring av matrikkel (pdf, 92KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314474_1_A!d-1100147697!TT1WWk?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314475_1_A!d-1100147697!qvnySN",
+          "title": "Kongeveien 48 - Enebolig - 1983 (pdf, 11,6MB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-314475_1_A!d-1100147697!qvnySN?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144200!QIJNaV": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:10.878Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144200!QIJNaV",
+      "title": "Rammeavtale for tilkallingsvikar - 01012027 - 30062027",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72931",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/19953-19",
+        "DEPARTMENT": "Oppfølging hjemmeboende"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144040!MooLpQ": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:12.118Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144040!MooLpQ",
+      "title": "Skoppum idrettslag - søknad om spiremidler - avslag",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72771",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/10320-51",
+        "DEPARTMENT": "Kultur og fritid"
+      },
+      "textFields": {
+        "Journaldato": "25.11.2026",
+        "Brevdato": "24.11.2026",
+        "Mottaker": "Skoppum Idrettslag"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304587_1_A!d-1100144040!XPE3tZ",
+          "title": "Skoppum idrettslag - søknad om spiremidler - avslag (pdf, 89KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304587_1_A!d-1100144040!XPE3tZ?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 1,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304587_1_A!d-1100144040!XPE3tZ?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304587_1_A!d-1100144040!XPE3tZ",
+          "title": "Skoppum idrettslag - søknad om spiremidler - avslag (pdf, 89KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304587_1_A!d-1100144040!XPE3tZ?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144402!LrroFi": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:13.345Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144402!LrroFi",
+      "title": "Svar på søknad - Innkjøpsrådgiver Kommunedirektørens stab, Horten kommune - st. ref. 5209023298",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/73133",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20139-39",
+        "DEPARTMENT": "Organisasjon og samfunnsutvikling"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144298!IDa2KC": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:14.618Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144298!IDa2KC",
+      "title": "Etterlysning av ferdigmelding",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/73029",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2025/18425-5",
+        "DEPARTMENT": "Kommunalteknisk driftsavdeling"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026",
+        "Mottaker": "TORE HARALDSTAD & CO AS"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305120_1_A!d-1100144298!WThQxK",
+          "title": "Etterlysning av ferdigmelding (pdf, 132KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305120_1_A!d-1100144298!WThQxK?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 1,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305120_1_A!d-1100144298!WThQxK?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305120_1_A!d-1100144298!WThQxK",
+          "title": "Etterlysning av ferdigmelding (pdf, 132KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305120_1_A!d-1100144298!WThQxK?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144161!02y4vP": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:15.937Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144161!02y4vP",
+      "title": "100/139 - nytt bygg - garasje - søknad om igangsettingstillatelse - 100/144",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72892",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2025/20308-12",
+        "DEPARTMENT": "Plan og utbyggingstjenester"
+      },
+      "textFields": {
+        "Journaldato": "25.11.2026",
+        "Brevdato": "24.11.2026",
+        "Avsender": "SELTOR AS"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 22,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304844_1_A!d-1100144161!DOile4",
+          "title": "100/139 - nytt bygg - garasje - søknad om igangsettingstillatelse (pdf, 68KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304844_1_A!d-1100144161!DOile4?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304845_1_A!d-1100144161!OjITZ8",
+          "title": "2_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_PRO_Brannkonsept_RAMBØLL NORGE AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304845_1_A!d-1100144161!OjITZ8?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304846_1_A!d-1100144161!BuUp8X",
+          "title": "3_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Montering av bærende metall- eller betongkonstruksjoner_NILS LØFF AS (pdf, 316KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304846_1_A!d-1100144161!BuUp8X?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304847_1_A!d-1100144161!BITZMd",
+          "title": "4_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Riving og miljøsanering_HS ANLEGG AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304847_1_A!d-1100144161!BITZMd?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304848_1_A!d-1100144161!RZM3dI",
+          "title": "5_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_PRO_Geoteknikk_RAMBØLL NORGE AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304848_1_A!d-1100144161!RZM3dI?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304849_1_A!d-1100144161!fmL47k",
+          "title": "6_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Tømrerarbeid og montering av trekonstruksjoner_SELTOR AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304849_1_A!d-1100144161!fmL47k?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304850_1_A!d-1100144161!zhyuib",
+          "title": "7_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_PRO_Vannforsynings og avløpsanlegg_RAMBØLL NORGE AS (pdf, 316KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304850_1_A!d-1100144161!zhyuib?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304851_1_A!d-1100144161!rO035L",
+          "title": "8_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_PRO_Arkitektur_SELTOR AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304851_1_A!d-1100144161!rO035L?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304852_1_A!d-1100144161!4FuuN5",
+          "title": "9_KORR_RedegjoerelseAndreNaturMiljoeforhold_Omsøkt plassering (pdf, 30KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304852_1_A!d-1100144161!4FuuN5?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304853_1_A!d-1100144161!12E7O4",
+          "title": "10_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_PRO_Veg-, utearealer og landskapsutforming_SELTOR AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304853_1_A!d-1100144161!12E7O4?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304854_1_A!d-1100144161!dS4woC",
+          "title": "11_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_PRO_Oppmålingsteknisk prosjektering_INGENIØRSERVICE AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304854_1_A!d-1100144161!dS4woC?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304855_1_A!d-1100144161!fLsacr",
+          "title": "12_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Veg- og grunnarbeider_HS ANLEGG AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304855_1_A!d-1100144161!fLsacr?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304856_1_A!d-1100144161!We3bKa",
+          "title": "13_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Plasstøpte betongkonstruksjoner_SELTOR AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304856_1_A!d-1100144161!We3bKa?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304857_1_A!d-1100144161!bPVYd3",
+          "title": "14_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_KONTROLL_Geoteknikk (i tiltaksklasse 2 og 3)_SIV ING ERLING F JOHNSEN AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304857_1_A!d-1100144161!bPVYd3?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304858_1_A!d-1100144161!xTzVve",
+          "title": "15_KORR_AndreRedegjoerelser_Stikningsplan (pdf, 598KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304858_1_A!d-1100144161!xTzVve?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304859_1_A!d-1100144161!Pf66cg",
+          "title": "16_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Vannforsynings- og avløpsanlegg_HS ANLEGG AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304859_1_A!d-1100144161!Pf66cg?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304860_1_A!d-1100144161!yMISVI",
+          "title": "17_KORR_AndreRedegjoerelser_Følgebrev (pdf, 98KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304860_1_A!d-1100144161!yMISVI?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304861_1_A!d-1100144161!lQscJ1",
+          "title": "18_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Landskapsutforming_HS ANLEGG AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304861_1_A!d-1100144161!lQscJ1?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304862_1_A!d-1100144161!xOfNLw",
+          "title": "19_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_PRO_Konstruksjonssikkerhet_RAMBØLL NORGE AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304862_1_A!d-1100144161!xOfNLw?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304863_1_A!d-1100144161!4jbMaS",
+          "title": "20_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Innmåling og utstikking av tiltak_INGENIØRSERVICE AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304863_1_A!d-1100144161!4jbMaS?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304867_1_A!d-1100144161!V2kPsh",
+          "title": "24_Gjennomføringsplan_Gjennomfoeringsplan (pdf, 53KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304867_1_A!d-1100144161!V2kPsh?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": null,
+          "title": "5 systemfiler som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 21,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304844_1_A!d-1100144161!DOile4?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304844_1_A!d-1100144161!DOile4",
+          "title": "100/139 - nytt bygg - garasje - søknad om igangsettingstillatelse (pdf, 68KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304844_1_A!d-1100144161!DOile4?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304845_1_A!d-1100144161!OjITZ8",
+          "title": "2_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_PRO_Brannkonsept_RAMBØLL NORGE AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304845_1_A!d-1100144161!OjITZ8?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304846_1_A!d-1100144161!BuUp8X",
+          "title": "3_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Montering av bærende metall- eller betongkonstruksjoner_NILS LØFF AS (pdf, 316KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304846_1_A!d-1100144161!BuUp8X?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304847_1_A!d-1100144161!BITZMd",
+          "title": "4_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Riving og miljøsanering_HS ANLEGG AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304847_1_A!d-1100144161!BITZMd?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304848_1_A!d-1100144161!RZM3dI",
+          "title": "5_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_PRO_Geoteknikk_RAMBØLL NORGE AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304848_1_A!d-1100144161!RZM3dI?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304849_1_A!d-1100144161!fmL47k",
+          "title": "6_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Tømrerarbeid og montering av trekonstruksjoner_SELTOR AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304849_1_A!d-1100144161!fmL47k?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304850_1_A!d-1100144161!zhyuib",
+          "title": "7_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_PRO_Vannforsynings og avløpsanlegg_RAMBØLL NORGE AS (pdf, 316KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304850_1_A!d-1100144161!zhyuib?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304851_1_A!d-1100144161!rO035L",
+          "title": "8_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_PRO_Arkitektur_SELTOR AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304851_1_A!d-1100144161!rO035L?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304852_1_A!d-1100144161!4FuuN5",
+          "title": "9_KORR_RedegjoerelseAndreNaturMiljoeforhold_Omsøkt plassering (pdf, 30KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304852_1_A!d-1100144161!4FuuN5?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304853_1_A!d-1100144161!12E7O4",
+          "title": "10_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_PRO_Veg-, utearealer og landskapsutforming_SELTOR AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304853_1_A!d-1100144161!12E7O4?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304854_1_A!d-1100144161!dS4woC",
+          "title": "11_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_PRO_Oppmålingsteknisk prosjektering_INGENIØRSERVICE AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304854_1_A!d-1100144161!dS4woC?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304855_1_A!d-1100144161!fLsacr",
+          "title": "12_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Veg- og grunnarbeider_HS ANLEGG AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304855_1_A!d-1100144161!fLsacr?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304856_1_A!d-1100144161!We3bKa",
+          "title": "13_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Plasstøpte betongkonstruksjoner_SELTOR AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304856_1_A!d-1100144161!We3bKa?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304857_1_A!d-1100144161!bPVYd3",
+          "title": "14_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_KONTROLL_Geoteknikk (i tiltaksklasse 2 og 3)_SIV ING ERLING F JOHNSEN AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304857_1_A!d-1100144161!bPVYd3?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304858_1_A!d-1100144161!xTzVve",
+          "title": "15_KORR_AndreRedegjoerelser_Stikningsplan (pdf, 598KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304858_1_A!d-1100144161!xTzVve?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304859_1_A!d-1100144161!Pf66cg",
+          "title": "16_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Vannforsynings- og avløpsanlegg_HS ANLEGG AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304859_1_A!d-1100144161!Pf66cg?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304860_1_A!d-1100144161!yMISVI",
+          "title": "17_KORR_AndreRedegjoerelser_Følgebrev (pdf, 98KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304860_1_A!d-1100144161!yMISVI?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304861_1_A!d-1100144161!lQscJ1",
+          "title": "18_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Landskapsutforming_HS ANLEGG AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304861_1_A!d-1100144161!lQscJ1?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304862_1_A!d-1100144161!xOfNLw",
+          "title": "19_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_PRO_Konstruksjonssikkerhet_RAMBØLL NORGE AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304862_1_A!d-1100144161!xOfNLw?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304863_1_A!d-1100144161!4jbMaS",
+          "title": "20_ANKO_ErklaeringAnsvarsrett_Ansvarsrett_UTF_Innmåling og utstikking av tiltak_INGENIØRSERVICE AS (pdf, 315KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304863_1_A!d-1100144161!4jbMaS?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304867_1_A!d-1100144161!V2kPsh",
+          "title": "24_Gjennomføringsplan_Gjennomfoeringsplan (pdf, 53KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-304867_1_A!d-1100144161!V2kPsh?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144291!0MDzq4": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:17.109Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144291!0MDzq4",
+      "title": "Brev til ordfører - leirskole",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/73022",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2025/21057-68",
+        "DEPARTMENT": "Ordfører"
+      },
+      "textFields": {
+        "Journaldato": "25.11.2026",
+        "Avsender": "En 6. klassing"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305111_1_A!d-1100144291!um5uiy",
+          "title": "Brev til ordfører - leirskole (pdf, 936KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305111_1_A!d-1100144291!um5uiy?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 1,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305111_1_A!d-1100144291!um5uiy?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305111_1_A!d-1100144291!um5uiy",
+          "title": "Brev til ordfører - leirskole (pdf, 936KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305111_1_A!d-1100144291!um5uiy?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144404!aDQM3n": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:18.351Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144404!aDQM3n",
+      "title": "Svar på søknad - Barne- og ungdomsarbeider  Rørehagen Barnehage, Horten kommune - st. ref. 5212612103",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/73135",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20233-5",
+        "DEPARTMENT": "Rørehagen barnehage"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        },
+        {
+          "identifier": null,
+          "title": "1 systemfil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144260!9JUYnb": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:19.603Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144260!9JUYnb",
+      "title": "48/237 (under oppretting) - seksjonering - mangelbrev",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72991",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/19303-3",
+        "DEPARTMENT": "Plan og utbyggingstjenester"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026",
+        "Mottaker": "Mottaker"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305060_1_A!d-1100144260!42thjP",
+          "title": "48/237 (under oppretting) - seksjonering - mangelbrev (pdf, 105KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305060_1_A!d-1100144260!42thjP?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 1,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305060_1_A!d-1100144260!42thjP?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305060_1_A!d-1100144260!42thjP",
+          "title": "48/237 (under oppretting) - seksjonering - mangelbrev (pdf, 105KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305060_1_A!d-1100144260!42thjP?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144416!Z31Uz2": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:22.093Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144416!Z31Uz2",
+      "title": "Herman Smiths Gate 20a, 128/468 - Søknad om vann- og avløpsarbeid",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/73147",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20299-1",
+        "DEPARTMENT": "Kommunalteknisk driftsavdeling"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026",
+        "Avsender": "HANSEN GRAVING OG TRANSPORT"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 3,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305429_1_A!d-1100144416!gEgwKP",
+          "title": "Herman Smiths Gate 20a, 128/468 - Søknad om vann- og avløpsarbeid (pdf, 176KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305429_1_A!d-1100144416!gEgwKP?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305430_1_A!d-1100144416!Q8Jrj2",
+          "title": "Kartskisse med tegnforklaring - 128/468 Herman Smiths Gate 20a (pdf, 78KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305430_1_A!d-1100144416!Q8Jrj2?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305431_1_A!d-1100144416!YMvCLh",
+          "title": "Kartskisse - 128/468 Herman Smiths Gate 20a (pdf, 53KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305431_1_A!d-1100144416!YMvCLh?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 3,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305429_1_A!d-1100144416!gEgwKP?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305429_1_A!d-1100144416!gEgwKP",
+          "title": "Herman Smiths Gate 20a, 128/468 - Søknad om vann- og avløpsarbeid (pdf, 176KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305429_1_A!d-1100144416!gEgwKP?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305430_1_A!d-1100144416!Q8Jrj2",
+          "title": "Kartskisse med tegnforklaring - 128/468 Herman Smiths Gate 20a (pdf, 78KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305430_1_A!d-1100144416!Q8Jrj2?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305431_1_A!d-1100144416!YMvCLh",
+          "title": "Kartskisse - 128/468 Herman Smiths Gate 20a (pdf, 53KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305431_1_A!d-1100144416!YMvCLh?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144447!ngTvM2": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:23.355Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144447!ngTvM2",
+      "title": "Herman Smiths Gate 20a, 128/468 - Godkjenning av søknad om vann- og avløpsarbeid",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/73178",
+        "DATE": "26.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20299-2",
+        "DEPARTMENT": "Kommunalteknisk driftsavdeling"
+      },
+      "textFields": {
+        "Brev-/journaldato": "26.11.2026",
+        "Mottaker": "HANSEN GRAVING OG TRANSPORT"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305494_1_A!d-1100144447!05tAtH",
+          "title": "Herman Smiths Gate 20a, 128/468 - Godkjenning av søknad om vann- og avløpsarbeid (pdf, 148KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305494_1_A!d-1100144447!05tAtH?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 1,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305494_1_A!d-1100144447!05tAtH?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305494_1_A!d-1100144447!05tAtH",
+          "title": "Herman Smiths Gate 20a, 128/468 - Godkjenning av søknad om vann- og avløpsarbeid (pdf, 148KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305494_1_A!d-1100144447!05tAtH?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100145862!6nA8hq": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:24.568Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100145862!6nA8hq",
+      "title": "Herman Smiths Gate 20a, 128/468 - Ferdigmelding for vann- og avløpsarbeid",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/74593",
+        "DATE": "02.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20299-3",
+        "DEPARTMENT": "Kommunalteknisk driftsavdeling"
+      },
+      "textFields": {
+        "Brev-/journaldato": "02.12.2026",
+        "Avsender": "HANSEN GRAVING OG TRANSPORT"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 4,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309122_1_A!d-1100145862!YmbQgU",
+          "title": "Herman Smiths Gate 20a, 128/468 - Ferdigmelding for vann- og avløpsarbeid (pdf, 190KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309122_1_A!d-1100145862!YmbQgU?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309123_1_A!d-1100145862!MJDzaK",
+          "title": "Kartskisse - 128/468 Herman Smiths Gate 20a (pdf, 63KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309123_1_A!d-1100145862!MJDzaK?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309124_1_A!d-1100145862!E6VRrT",
+          "title": "Sluttdokumentasjon - 128/468 Herman Smiths Gate 20a (pdf, 30KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309124_1_A!d-1100145862!E6VRrT?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309125_1_A!d-1100145862!EEKKhS",
+          "title": "Kartskisse med tegnforklaring - 128/468 Herman Smiths Gate 20a (pdf, 88KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309125_1_A!d-1100145862!EEKKhS?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 4,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309122_1_A!d-1100145862!YmbQgU?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309122_1_A!d-1100145862!YmbQgU",
+          "title": "Herman Smiths Gate 20a, 128/468 - Ferdigmelding for vann- og avløpsarbeid (pdf, 190KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309122_1_A!d-1100145862!YmbQgU?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309123_1_A!d-1100145862!MJDzaK",
+          "title": "Kartskisse - 128/468 Herman Smiths Gate 20a (pdf, 63KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309123_1_A!d-1100145862!MJDzaK?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309124_1_A!d-1100145862!E6VRrT",
+          "title": "Sluttdokumentasjon - 128/468 Herman Smiths Gate 20a (pdf, 30KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309124_1_A!d-1100145862!E6VRrT?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309125_1_A!d-1100145862!EEKKhS",
+          "title": "Kartskisse med tegnforklaring - 128/468 Herman Smiths Gate 20a (pdf, 88KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309125_1_A!d-1100145862!EEKKhS?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100146016!M1vncT": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:25.709Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100146016!M1vncT",
+      "title": "Herman Smiths Gate 20a, 128/468 - Godkjenning av ferdigmelding for vann- og avløpsarbeid",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/74747",
+        "DATE": "03.12.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20299-4",
+        "DEPARTMENT": "Kommunalteknisk driftsavdeling"
+      },
+      "textFields": {
+        "Brev-/journaldato": "03.12.2026",
+        "Mottaker": "HANSEN GRAVING OG TRANSPORT"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309775_1_A!d-1100146016!RPAflp",
+          "title": "Herman Smiths Gate 20a, 128/468 - Godkjenning av ferdigmelding for vann- og avløpsarbeid (pdf, 130KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309775_1_A!d-1100146016!RPAflp?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 1,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309775_1_A!d-1100146016!RPAflp?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309775_1_A!d-1100146016!RPAflp",
+          "title": "Herman Smiths Gate 20a, 128/468 - Godkjenning av ferdigmelding for vann- og avløpsarbeid (pdf, 130KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-309775_1_A!d-1100146016!RPAflp?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144190!qjemdP": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:27.025Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144190!qjemdP",
+      "title": "Rammeavtale for tilkallingsvikar - 01012027 - 30062027",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72921",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/19953-15",
+        "DEPARTMENT": "Oppfølging hjemmeboende"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144121!AKvCLM": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:28.393Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144121!AKvCLM",
+      "title": "Rammeavtale for tilkallingsvikar - 01112026 - 06122026",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72852",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2025/18654-495",
+        "DEPARTMENT": "Oppfølging hjemmeboende"
+      },
+      "textFields": {
+        "Journaldato": "25.11.2026",
+        "Brevdato": "24.11.2026",
+        "Mottaker": "Line-Anita Knotten Paasche"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144299!dF46Rk": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:29.590Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144299!dF46Rk",
+      "title": "12/66 - Inger Alver Gløersens vei 51 - balkong - avklaring og situasjonsplan",
+      "documentStatus": "public_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/73030",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20068-4",
+        "DEPARTMENT": "Plan og utbyggingstjenester"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026",
+        "Avsender": "Vivos Byggkonsult As"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 2,
+      "files": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305121_1_A!d-1100144299!lDnLzh",
+          "title": "12/66 - Inger Alver Gløersens vei 51 - balkong - avklaring og situasjonsplan (pdf, 422KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305121_1_A!d-1100144299!lDnLzh?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305122_1_A!d-1100144299!xwoXUH",
+          "title": "Inger Alver Gløersens vei 51 - Situasjonsplan - 17112026 (1) (pdf, 372KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305122_1_A!d-1100144299!xwoXUH?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ],
+      "pdfAvailable": true,
+      "pdfCount": 2,
+      "pdfUrl": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305121_1_A!d-1100144299!lDnLzh?pid=24",
+      "pdfFiles": [
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305121_1_A!d-1100144299!lDnLzh",
+          "title": "12/66 - Inger Alver Gløersens vei 51 - balkong - avklaring og situasjonsplan (pdf, 422KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305121_1_A!d-1100144299!lDnLzh?pid=24",
+          "type": "Text",
+          "isPdf": true
+        },
+        {
+          "identifier": "v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305122_1_A!d-1100144299!xwoXUH",
+          "title": "Inger Alver Gløersens vei 51 - Situasjonsplan - 17112026 (1) (pdf, 372KB)",
+          "url": "https://www.horten.kommune.no/api/presentation/v2/nye-innsyn/filer/v-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-305122_1_A!d-1100144299!xwoXUH?pid=24",
+          "type": "Text",
+          "isPdf": true
+        }
+      ]
+    }
+  },
+  "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144247!1G9fFi": {
+    "fetchedAt": "2026-12-16T15:25:53.845659+00:00",
+    "payload": {
+      "ok": true,
+      "source": "https://www.horten.kommune.no",
+      "mode": "document",
+      "fetchedAt": "2026-12-16T15:26:30.831Z",
+      "documentIdentifier": "d-ab97bcf8__a0c4__4689__b236__9b89dcb06f7a-1100144247!1G9fFi",
+      "title": "Bekymringsmelding - svar",
+      "documentStatus": "public_non_pdf_files_found",
+      "hortenStatusCode": 200,
+      "hortenMessages": [
+        {
+          "text": "Det gikk fint."
+        }
+      ],
+      "metadata": {
+        "FRIENDLY_ID": "2026/72978",
+        "DATE": "25.11.2026",
+        "CASE_DOCUMENT_FRIENDLY_ID": "2026/20259-2",
+        "DEPARTMENT": "Helseforvaltning og tjenesteutvikling"
+      },
+      "textFields": {
+        "Brev-/journaldato": "25.11.2026"
+      },
+      "publicFilesAvailable": true,
+      "fileCount": 1,
+      "files": [
+        {
+          "identifier": null,
+          "title": "1 fil som ikke er publisert.",
+          "url": null,
+          "type": "Text",
+          "isPdf": false
+        }
+      ],
+      "pdfAvailable": false,
+      "pdfCount": 0,
+      "pdfUrl": null,
+      "pdfFiles": []
+    }
   }
 }
